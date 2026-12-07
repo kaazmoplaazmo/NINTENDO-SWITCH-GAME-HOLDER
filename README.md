@@ -17,3 +17,10 @@ Requirements:
 
 
 Printing:
+1. Print all files in the print folder, seperately.
+2. Do not print the files in the Dont print folder, they are only for an idea of the final print.
+
+
+Assembly:
+1. After printing place the lid on top of the main box and align their hinges.
+2. Take a piece of filament 1.7
