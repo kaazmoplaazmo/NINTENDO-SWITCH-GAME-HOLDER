@@ -27,6 +27,7 @@ Assembly:
 3. Insert the filament into the hinges. 
 4. Melt the protruding ends with a solder or hot flat metal.
 5. DO NOT MELT THE HINGES.
+6. Press the covers gently on the grooves.
 
 
 
