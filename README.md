@@ -1,7 +1,7 @@
 # NINTENDO-SWITCH-GAME-HOLDER
 A Nintendo Switch game cartridge holder in the shape of a mystery box from Pokemon Go. Made with CAD using Onshape.
 
-I made it because other cartridge holders on the internet were pretty expensive and plain, so I decided to make one that cn be 3d Printed for cheap.
+I made it because other cartridge holders on the internet were pretty expensive and plain, so I decided to make one that can be 3d Printed for cheap.
 
 Requirements:
 1. 3D Printer
@@ -23,4 +23,15 @@ Printing:
 
 Assembly:
 1. After printing place the lid on top of the main box and align their hinges.
-2. Take a piece of filament 1.7
+2. Take a piece of filament 1.75mm in diameter and 100 mm in length.
+3. Insert the filament into the hinges. 
+4. Melt the protruding ends with a solder or hot flat metal.
+5. DO NOT MELT THE HINGES.
+
+
+
+
+Images are in the image folder.
+
+Have fun!
+Please give feedback:)
