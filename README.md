@@ -7,6 +7,7 @@ Requirements:
 1. 3D Printer
 2. Filament (preferably PETG)
 
+<img width="898" height="636" alt="image" src="https://github.com/user-attachments/assets/c2b8f009-2203-4599-9b25-89ee661227b4" />
 
  Features:
  1. Filament Hinge
@@ -30,6 +31,7 @@ Assembly:
 6. Press the covers gently on the grooves.
 
 
+<img width="991" height="665" alt="image" src="https://github.com/user-attachments/assets/624bbf02-e28b-45bd-adce-ffb384a3e19a" />
 
 
 Images are in the image folder.
