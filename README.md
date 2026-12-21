@@ -58,5 +58,10 @@ Please give feedback:)
 
 
 
+<img width="629" height="351" alt="image" src="https://github.com/user-attachments/assets/eb6a8007-f62c-4c52-8432-66f9418d7b1f" />
+
+
+
+
 
 Demo link: https://cad.onshape.com/documents/e9bef9f7160701bf8af6749c/w/d7affd9b20e042ff63656d35/e/4786620234821362eac1ae89?renderMode=0&uiState=6b167927cdb4fd293edddd73
